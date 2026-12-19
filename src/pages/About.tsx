@@ -6,11 +6,16 @@ export default function About() {
   return (
 <div className="bg-gray-900 text-gray-100 min-h-screen px-6 py-12 space-y-12">
   <section className="text-center space-y-2">
-    <img src="/images/profile.jpg" className="mx-auto rounded-full w-32 h-32 shadow-lg" />
+    <img src="/images/profile.jpg" alt="Fred Hyeonuk Nam" className="mx-auto rounded-full w-32 h-32 shadow-lg" />
     <h1 className="text-3xl font-extrabold tracking-tight">Hyeonuk Nam</h1>
-    <p className="text-indigo-400 italic">Researcher · Musician · Guitar Luthier</p>
+    <p className="text-indigo-400 italic">Audio AI researcher · Musician · Guitar builder</p>
   </section>
 
+
+        <section className="bg-gray-800/80 p-6 rounded-xl shadow-md">
+          <h2 className="text-2xl font-bold text-indigo-300 mb-4">Now</h2>
+          <p className="text-gray-300">I work on real-time music interaction at SORI. My earlier research asked how machines recognize the sounds around them; now I also ask how they can respond to a person making music.</p>
+        </section>
 
         {/* Introduction */}
         <section className="bg-gray-800/80 p-6 rounded-xl shadow-md backdrop-blur-sm">

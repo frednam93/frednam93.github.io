@@ -12,7 +12,7 @@ export default function Music() {
 
       <ul className="space-y-4">
         <li className="bg-gray-800 border-l-4 border-pink-400 p-4 rounded shadow-sm hover:shadow-md transition-shadow">
-          <strong>Nam Heeon (Solo)</strong> — <em>Psychedelic Disco - A Flowing Life</em> (EP Album)<br />
+          <strong>Nam Heeon (남현, solo)</strong> — <em>Psychedelic Disco - A Flowing Life</em> (EP Album)<br />
           <a
             href="https://music.youtube.com/playlist?list=OLAK5uy_kqy--hJp2od2hWdz1cuLb5xth_OPH4R7I&si=6WUOElBIpTEaUAbJ"
             target="_blank"
@@ -23,12 +23,9 @@ export default function Music() {
           </a>
         </li>
 
-        <li className="bg-gray-800 border-l-4 border-green-400 p-4 rounded shadow-sm hover:shadow-md transition-shadow">
-          <strong>Nam Heeon (Solo)</strong> — <em>Freedom</em> (10-song full album in production)
-        </li>
 
         <li className="bg-gray-800 border-l-4 border-purple-400 p-4 rounded shadow-sm hover:shadow-md transition-shadow">
-          <strong>Oyan (Band)</strong> — <em>Wooyadongdong</em> (Single)<br />
+          <strong>Oyan (오얀, band)</strong> — <em>Wooyadongdong</em> (Single)<br />
           <a
             href="https://music.youtube.com/playlist?list=OLAK5uy_kc2L_5CY89fZ2pw5LstzUg4w86WYER_Hs&si=CWLx7AQUSzN_nINR"
             target="_blank"
@@ -39,13 +36,7 @@ export default function Music() {
           </a>
         </li>
 
-        <li className="bg-gray-800 border-l-4 border-blue-400 p-4 rounded shadow-sm hover:shadow-md transition-shadow">
-          <strong>Oyan (Band)</strong> — Preparing full album + <span className="font-bold">live show at Rolling Hall</span> on <strong>Nov 1st</strong>
-        </li>
 
-        <li className="bg-gray-800 border-l-4 border-yellow-400 p-4 rounded shadow-sm hover:shadow-md transition-shadow">
-          Preparing a <strong>new band</strong> project with new members
-        </li>
       </ul>
 
       <div className="mt-10 text-center space-y-4">

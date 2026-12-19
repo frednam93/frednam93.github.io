@@ -17,7 +17,7 @@ export default function Guitars() {
           </p>
           <img
             src="/images/pitell.jpg"
-            alt="Petell Guitar"
+            alt="Hand-built Pitell guitar"
             className="rounded-lg shadow-md border border-gray-700"
           />
         </div>
